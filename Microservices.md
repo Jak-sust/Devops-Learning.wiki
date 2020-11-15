@@ -65,7 +65,7 @@ sudo docker run -it --name node_api_container -d node_app:latest
 ```
 for ip address inspect container: sudo docker inspect node_api_containe 
 
-NOw creat another folder named nginx_gateway and create files:
+Now create another folder named nginx_gateway and create files:
 
 nginx_gateway/nginx.conf
 ```
